@@ -122,7 +122,7 @@ def create_qa_chain(db):
     llm = ChatGroq(
         model="llama-3.1-8b-instant",
         temperature=0,
-        api_key=os.getenv("GORQ_API_KEY")
+        api_key=os.getenv("GROQ_API_KEY")
     )
 
     prompt = PromptTemplate(
