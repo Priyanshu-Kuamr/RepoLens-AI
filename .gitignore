@@ -2,3 +2,4 @@ clean_env/
 .vscode/
 .env
 __pycache__/
+repo/
